@@ -1,0 +1,1 @@
+tcpdump: (cannot open BPF device) /dev/bpf0: Operation not permitted

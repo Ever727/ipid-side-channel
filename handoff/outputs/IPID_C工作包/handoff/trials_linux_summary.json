@@ -1,0 +1,31 @@
+{
+  "groups": [
+    {
+      "run_id": "linux-4.15.0-20-generic-20261208-0830",
+      "condition": "quiet",
+      "n": 40,
+      "TP": 20,
+      "TN": 20,
+      "FP": 0,
+      "FN": 0,
+      "unknown_positive": 0,
+      "unknown_negative": 0,
+      "coverage": 1.0,
+      "accuracy_resolved": 1.0,
+      "correct_per_all_trials": 1.0,
+      "correct_wilson95": [
+        0.9123783988027135,
+        1
+      ],
+      "recall_resolved": 1.0,
+      "recall_per_all_positive": 1.0,
+      "FPR_resolved": 0.0,
+      "FP_per_all_negative": 0.0,
+      "unknown_rate": 0.0,
+      "latency_median_ms": 613.958,
+      "latency_p95_ms": 621.962,
+      "total_probes": 1200
+    }
+  ],
+  "note": "Each row must be one independently established trial, not one probe. Wilson intervals assume independent trials. Do not pool sessions without discussing dependence."
+}

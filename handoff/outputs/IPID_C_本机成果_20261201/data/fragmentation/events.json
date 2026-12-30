@@ -1,0 +1,55 @@
+[
+  {
+    "experiment": "udp_large_df0",
+    "count_requested": 5,
+    "df_requested": 0,
+    "destination": "127.0.0.1",
+    "source_port": 43399,
+    "destination_port": 43303,
+    "payload_bytes": 32000,
+    "start": 1796092582.7263181,
+    "sent": 5,
+    "errors": [],
+    "end": 1796092583.444842,
+    "received": 5,
+    "received_lengths": [
+      32000
+    ]
+  },
+  {
+    "experiment": "udp_large_df1",
+    "count_requested": 5,
+    "df_requested": 1,
+    "destination": "127.0.0.1",
+    "source_port": 43399,
+    "destination_port": 43304,
+    "payload_bytes": 32000,
+    "start": 1796092583.445394,
+    "sent": 0,
+    "errors": [
+      {
+        "errno": 40,
+        "message": "[Errno 40] Message too long"
+      },
+      {
+        "errno": 40,
+        "message": "[Errno 40] Message too long"
+      },
+      {
+        "errno": 40,
+        "message": "[Errno 40] Message too long"
+      },
+      {
+        "errno": 40,
+        "message": "[Errno 40] Message too long"
+      },
+      {
+        "errno": 40,
+        "message": "[Errno 40] Message too long"
+      }
+    ],
+    "end": 1796092584.1531441,
+    "received": 0,
+    "received_lengths": []
+  }
+]

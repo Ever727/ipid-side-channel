@@ -1,0 +1,35 @@
+{
+  "input_n": 200,
+  "excluded_fragment_packets": 0,
+  "groups": [
+    {
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "proto": "17",
+      "df": "False",
+      "sport": "41001",
+      "dport": "41010",
+      "tcp_flags": "",
+      "n": 100,
+      "zero_ratio": 0.0,
+      "unique_count": 100,
+      "delta_plus1_ratio": 0.0,
+      "median_delta": 32159
+    },
+    {
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "proto": "17",
+      "df": "True",
+      "sport": "41002",
+      "dport": "41010",
+      "tcp_flags": "",
+      "n": 100,
+      "zero_ratio": 1.0,
+      "unique_count": 1,
+      "delta_plus1_ratio": 0.0,
+      "median_delta": 0
+    }
+  ],
+  "interpretation": "Descriptive evidence only. Random-looking values do not prove cryptographic randomness. Groups with n < 30 are preliminary."
+}

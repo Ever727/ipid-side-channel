@@ -1,0 +1,189 @@
+{
+  "environment": {
+    "scope": "loopback_only",
+    "started": 1796092691.384279,
+    "suite": "tcp",
+    "sw_vers": "ProductName:\t\tmacOS\nProductVersion:\t\t15.6\nBuildVersion:\t\t24G84",
+    "kernel": "24.6.0 Darwin Kernel Version 24.6.0: Mon Jul 14 11:30:40 PDT 2025; root:xnu-11417.140.69~1/RELEASE_ARM64_T8132",
+    "rfc6864": "net.inet.ip.rfc6864: 1",
+    "interface": "lo0: flags=8049<UP,LOOPBACK,RUNNING,MULTICAST> mtu 16384\n\toptions=1203<RXCSUM,TXCSUM,TXSTATUS,SW_TIMESTAMP>\n\tinet 127.0.0.1 netmask 0xff000000\n\tinet6 ::1 prefixlen 128 \n\tinet6 fe80::1%lo0 prefixlen 64 scopeid 0x1 \n\tnd6 options=201<PERFORMNUD,DAD>"
+  },
+  "captures": {
+    "mechanism": 5096,
+    "fragmentation": 5,
+    "crossflow_final": 600,
+    "tcp_final": 1678,
+    "reassembly": 30
+  },
+  "udp_df0": {
+    "n": 4096,
+    "zero_count": 0,
+    "distinct": 3949,
+    "collision_pairs": 153,
+    "adjacent_plus_one": 0,
+    "lag1_pearson": 0.006328921769969285,
+    "bins_16": [
+      255,
+      225,
+      254,
+      258,
+      279,
+      249,
+      262,
+      252,
+      259,
+      259,
+      268,
+      249,
+      267,
+      264,
+      234,
+      262
+    ],
+    "expected_collision_pairs_uniform_nonzero": 127.97070267795834,
+    "adjacent_plus_one_expected": 0.06248569466697185,
+    "max_frequency": 4,
+    "chi_square_16": 9.827501904178451,
+    "chi_square_p": 0.8304478939109393,
+    "chi_square_256_high": 274.25,
+    "chi_square_256_high_p": 0.19456469342222998,
+    "chi_square_256_low": 259.75,
+    "chi_square_256_low_p": 0.405738095997794
+  },
+  "udp_df1": {
+    "n": 1000,
+    "zero_count": 1000,
+    "distinct": 1,
+    "collision_pairs": 499500,
+    "adjacent_plus_one": 0,
+    "lag1_pearson": null,
+    "bins_16": [
+      1000,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "crossflow": {
+    "trials": 60,
+    "complete_trials": 60,
+    "captured_observer_packets": 120,
+    "captured_target_packets": 480,
+    "group0_n": 30,
+    "group16_n": 30,
+    "global_counter_matches": 0,
+    "group0_median": 34799,
+    "group16_median": 30862,
+    "ks_statistic": 0.19999999999999996,
+    "ks_p": 0.5940706297759378
+  },
+  "tcp": {
+    "trials": 40,
+    "valid_trials": 40,
+    "present": 20,
+    "absent": 20,
+    "observer_rsts": 240,
+    "observer_rsts_all_id_zero": true,
+    "server_packets": 819,
+    "server_packets_all_id_zero": true,
+    "target_response_packets": 579,
+    "complete_observer_trials": 40,
+    "complete_observer_rounds": 120,
+    "target_response_counts_by_truth": {
+      "present": 200,
+      "absent": 240
+    },
+    "target_acks_by_truth": {
+      "present": 200,
+      "absent": 0
+    },
+    "target_rsts_by_truth": {
+      "present": 0,
+      "absent": 240
+    },
+    "connection_survived_present": 20
+  },
+  "fragmentation": {
+    "df0": {
+      "experiment": "udp_large_df0",
+      "count_requested": 5,
+      "df_requested": 0,
+      "destination": "127.0.0.1",
+      "source_port": 43399,
+      "destination_port": 43303,
+      "payload_bytes": 32000,
+      "start": 1796092582.7263181,
+      "sent": 5,
+      "errors": [],
+      "end": 1796092583.444842,
+      "received": 5,
+      "received_lengths": [
+        32000
+      ]
+    },
+    "df1": {
+      "experiment": "udp_large_df1",
+      "count_requested": 5,
+      "df_requested": 1,
+      "destination": "127.0.0.1",
+      "source_port": 43399,
+      "destination_port": 43304,
+      "payload_bytes": 32000,
+      "start": 1796092583.445394,
+      "sent": 0,
+      "errors": [
+        {
+          "errno": 40,
+          "message": "[Errno 40] Message too long"
+        },
+        {
+          "errno": 40,
+          "message": "[Errno 40] Message too long"
+        },
+        {
+          "errno": 40,
+          "message": "[Errno 40] Message too long"
+        },
+        {
+          "errno": 40,
+          "message": "[Errno 40] Message too long"
+        },
+        {
+          "errno": 40,
+          "message": "[Errno 40] Message too long"
+        }
+      ],
+      "end": 1796092584.1531441,
+      "received": 0,
+      "received_lengths": []
+    },
+    "pcap_large_packets": 5,
+    "pcap_fragment_flags": 0
+  },
+  "reassembly": {
+    "in_order": {
+      "trials": 5,
+      "delivered": 5
+    },
+    "reverse_order": {
+      "trials": 5,
+      "delivered": 5
+    },
+    "mismatched_id": {
+      "trials": 5,
+      "delivered": 0
+    }
+  }
+}

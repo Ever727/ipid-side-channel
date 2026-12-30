@@ -1,0 +1,9 @@
+{
+  "scope": "loopback_only_not_remote_validation",
+  "macos": "15.6",
+  "build": "24G84",
+  "kernel": "24.6.0",
+  "ip_dontfrag_available": false,
+  "status": "unavailable",
+  "reason": "capture unavailable: tcpdump: (cannot open BPF device) /dev/bpf0: Operation not permitted\n"
+}

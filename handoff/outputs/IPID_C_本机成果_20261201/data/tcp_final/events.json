@@ -1,0 +1,1422 @@
+[
+  {
+    "trial": 1,
+    "truth": "present",
+    "client_port": 43210,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092691.5922291,
+        "before_nonce": 200000,
+        "after_nonce": 200001,
+        "target_start": 1796092691.622305,
+        "target_end": 1796092691.727514,
+        "end": 1796092691.757579
+      },
+      {
+        "start": 1796092691.8226008,
+        "before_nonce": 200002,
+        "after_nonce": 200003,
+        "target_start": 1796092691.8486578,
+        "target_end": 1796092691.9453492,
+        "end": 1796092691.975393
+      },
+      {
+        "start": 1796092692.040407,
+        "before_nonce": 200004,
+        "after_nonce": 200005,
+        "target_start": 1796092692.0704582,
+        "target_end": 1796092692.175662,
+        "end": 1796092692.20572
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 2,
+    "truth": "absent",
+    "client_port": 43211,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092692.440974,
+        "before_nonce": 200020,
+        "after_nonce": 200021,
+        "target_start": 1796092692.471029,
+        "target_end": 1796092692.576236,
+        "end": 1796092692.606286
+      },
+      {
+        "start": 1796092692.6713002,
+        "before_nonce": 200022,
+        "after_nonce": 200023,
+        "target_start": 1796092692.698603,
+        "target_end": 1796092692.8025951,
+        "end": 1796092692.831928
+      },
+      {
+        "start": 1796092692.896947,
+        "before_nonce": 200024,
+        "after_nonce": 200025,
+        "target_start": 1796092692.926996,
+        "target_end": 1796092693.030764,
+        "end": 1796092693.060817
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 3,
+    "truth": "present",
+    "client_port": 43212,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092693.296205,
+        "before_nonce": 200040,
+        "after_nonce": 200041,
+        "target_start": 1796092693.326251,
+        "target_end": 1796092693.431412,
+        "end": 1796092693.4614668
+      },
+      {
+        "start": 1796092693.5264761,
+        "before_nonce": 200042,
+        "after_nonce": 200043,
+        "target_start": 1796092693.556522,
+        "target_end": 1796092693.661717,
+        "end": 1796092693.691787
+      },
+      {
+        "start": 1796092693.756802,
+        "before_nonce": 200044,
+        "after_nonce": 200045,
+        "target_start": 1796092693.781906,
+        "target_end": 1796092693.876311,
+        "end": 1796092693.906373
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 4,
+    "truth": "present",
+    "client_port": 43213,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092694.141783,
+        "before_nonce": 200060,
+        "after_nonce": 200061,
+        "target_start": 1796092694.171836,
+        "target_end": 1796092694.277034,
+        "end": 1796092694.3070889
+      },
+      {
+        "start": 1796092694.372103,
+        "before_nonce": 200062,
+        "after_nonce": 200063,
+        "target_start": 1796092694.402144,
+        "target_end": 1796092694.507311,
+        "end": 1796092694.537347
+      },
+      {
+        "start": 1796092694.601023,
+        "before_nonce": 200064,
+        "after_nonce": 200065,
+        "target_start": 1796092694.631071,
+        "target_end": 1796092694.728541,
+        "end": 1796092694.7585862
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 5,
+    "truth": "present",
+    "client_port": 43214,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092694.9940429,
+        "before_nonce": 200080,
+        "after_nonce": 200081,
+        "target_start": 1796092695.024095,
+        "target_end": 1796092695.129303,
+        "end": 1796092695.1593459
+      },
+      {
+        "start": 1796092695.2243571,
+        "before_nonce": 200082,
+        "after_nonce": 200083,
+        "target_start": 1796092695.254403,
+        "target_end": 1796092695.3595798,
+        "end": 1796092695.389628
+      },
+      {
+        "start": 1796092695.454643,
+        "before_nonce": 200084,
+        "after_nonce": 200085,
+        "target_start": 1796092695.4818392,
+        "target_end": 1796092695.578517,
+        "end": 1796092695.608564
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 6,
+    "truth": "absent",
+    "client_port": 43215,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092695.843765,
+        "before_nonce": 200100,
+        "after_nonce": 200101,
+        "target_start": 1796092695.8738198,
+        "target_end": 1796092695.978509,
+        "end": 1796092696.00855
+      },
+      {
+        "start": 1796092696.073565,
+        "before_nonce": 200102,
+        "after_nonce": 200103,
+        "target_start": 1796092696.1036181,
+        "target_end": 1796092696.2087822,
+        "end": 1796092696.2388291
+      },
+      {
+        "start": 1796092696.30384,
+        "before_nonce": 200104,
+        "after_nonce": 200105,
+        "target_start": 1796092696.333882,
+        "target_end": 1796092696.439061,
+        "end": 1796092696.4651651
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 7,
+    "truth": "absent",
+    "client_port": 43216,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092696.698505,
+        "before_nonce": 200120,
+        "after_nonce": 200121,
+        "target_start": 1796092696.7285602,
+        "target_end": 1796092696.827471,
+        "end": 1796092696.857512
+      },
+      {
+        "start": 1796092696.922526,
+        "before_nonce": 200122,
+        "after_nonce": 200123,
+        "target_start": 1796092696.9525728,
+        "target_end": 1796092697.057749,
+        "end": 1796092697.08779
+      },
+      {
+        "start": 1796092697.1528032,
+        "before_nonce": 200124,
+        "after_nonce": 200125,
+        "target_start": 1796092697.181792,
+        "target_end": 1796092697.286977,
+        "end": 1796092697.317027
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 8,
+    "truth": "absent",
+    "client_port": 43217,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092697.550188,
+        "before_nonce": 200140,
+        "after_nonce": 200141,
+        "target_start": 1796092697.5802398,
+        "target_end": 1796092697.682698,
+        "end": 1796092697.7127402
+      },
+      {
+        "start": 1796092697.777754,
+        "before_nonce": 200142,
+        "after_nonce": 200143,
+        "target_start": 1796092697.8078048,
+        "target_end": 1796092697.915117,
+        "end": 1796092697.945183
+      },
+      {
+        "start": 1796092698.0102148,
+        "before_nonce": 200144,
+        "after_nonce": 200145,
+        "target_start": 1796092698.040271,
+        "target_end": 1796092698.145109,
+        "end": 1796092698.1737301
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 9,
+    "truth": "absent",
+    "client_port": 43218,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092698.408858,
+        "before_nonce": 200160,
+        "after_nonce": 200161,
+        "target_start": 1796092698.43891,
+        "target_end": 1796092698.544078,
+        "end": 1796092698.574131
+      },
+      {
+        "start": 1796092698.639146,
+        "before_nonce": 200162,
+        "after_nonce": 200163,
+        "target_start": 1796092698.665084,
+        "target_end": 1796092698.770249,
+        "end": 1796092698.798416
+      },
+      {
+        "start": 1796092698.863431,
+        "before_nonce": 200164,
+        "after_nonce": 200165,
+        "target_start": 1796092698.893481,
+        "target_end": 1796092698.9950972,
+        "end": 1796092699.0251489
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 10,
+    "truth": "absent",
+    "client_port": 43219,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092699.260295,
+        "before_nonce": 200180,
+        "after_nonce": 200181,
+        "target_start": 1796092699.290344,
+        "target_end": 1796092699.395576,
+        "end": 1796092699.425628
+      },
+      {
+        "start": 1796092699.4906418,
+        "before_nonce": 200182,
+        "after_nonce": 200183,
+        "target_start": 1796092699.520693,
+        "target_end": 1796092699.625267,
+        "end": 1796092699.6553159
+      },
+      {
+        "start": 1796092699.720334,
+        "before_nonce": 200184,
+        "after_nonce": 200185,
+        "target_start": 1796092699.747421,
+        "target_end": 1796092699.8483992,
+        "end": 1796092699.878456
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 11,
+    "truth": "present",
+    "client_port": 43220,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092700.113846,
+        "before_nonce": 200200,
+        "after_nonce": 200201,
+        "target_start": 1796092700.143894,
+        "target_end": 1796092700.245068,
+        "end": 1796092700.275121
+      },
+      {
+        "start": 1796092700.340132,
+        "before_nonce": 200202,
+        "after_nonce": 200203,
+        "target_start": 1796092700.370181,
+        "target_end": 1796092700.47278,
+        "end": 1796092700.498379
+      },
+      {
+        "start": 1796092700.563393,
+        "before_nonce": 200204,
+        "after_nonce": 200205,
+        "target_start": 1796092700.593441,
+        "target_end": 1796092700.695047,
+        "end": 1796092700.7250922
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 12,
+    "truth": "absent",
+    "client_port": 43221,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092700.960327,
+        "before_nonce": 200220,
+        "after_nonce": 200221,
+        "target_start": 1796092700.9903731,
+        "target_end": 1796092701.095062,
+        "end": 1796092701.12478
+      },
+      {
+        "start": 1796092701.1897972,
+        "before_nonce": 200222,
+        "after_nonce": 200223,
+        "target_start": 1796092701.215073,
+        "target_end": 1796092701.313869,
+        "end": 1796092701.343918
+      },
+      {
+        "start": 1796092701.4089322,
+        "before_nonce": 200224,
+        "after_nonce": 200225,
+        "target_start": 1796092701.4389791,
+        "target_end": 1796092701.544169,
+        "end": 1796092701.574213
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 13,
+    "truth": "absent",
+    "client_port": 43222,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092701.809345,
+        "before_nonce": 200240,
+        "after_nonce": 200241,
+        "target_start": 1796092701.839396,
+        "target_end": 1796092701.94459,
+        "end": 1796092701.973464
+      },
+      {
+        "start": 1796092702.038479,
+        "before_nonce": 200242,
+        "after_nonce": 200243,
+        "target_start": 1796092702.0650308,
+        "target_end": 1796092702.163834,
+        "end": 1796092702.1938822
+      },
+      {
+        "start": 1796092702.258892,
+        "before_nonce": 200244,
+        "after_nonce": 200245,
+        "target_start": 1796092702.288939,
+        "target_end": 1796092702.39412,
+        "end": 1796092702.423184
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 14,
+    "truth": "present",
+    "client_port": 43223,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092702.658566,
+        "before_nonce": 200260,
+        "after_nonce": 200261,
+        "target_start": 1796092702.6886232,
+        "target_end": 1796092702.792248,
+        "end": 1796092702.822305
+      },
+      {
+        "start": 1796092702.887321,
+        "before_nonce": 200262,
+        "after_nonce": 200263,
+        "target_start": 1796092702.9150321,
+        "target_end": 1796092703.015003,
+        "end": 1796092703.045079
+      },
+      {
+        "start": 1796092703.110097,
+        "before_nonce": 200264,
+        "after_nonce": 200265,
+        "target_start": 1796092703.14016,
+        "target_end": 1796092703.245364,
+        "end": 1796092703.275403
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 15,
+    "truth": "present",
+    "client_port": 43224,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092703.5108428,
+        "before_nonce": 200280,
+        "after_nonce": 200281,
+        "target_start": 1796092703.5408971,
+        "target_end": 1796092703.642285,
+        "end": 1796092703.672339
+      },
+      {
+        "start": 1796092703.7373571,
+        "before_nonce": 200282,
+        "after_nonce": 200283,
+        "target_start": 1796092703.764998,
+        "target_end": 1796092703.863859,
+        "end": 1796092703.893905
+      },
+      {
+        "start": 1796092703.95892,
+        "before_nonce": 200284,
+        "after_nonce": 200285,
+        "target_start": 1796092703.9889832,
+        "target_end": 1796092704.094187,
+        "end": 1796092704.1242409
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 16,
+    "truth": "present",
+    "client_port": 43225,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092704.3597188,
+        "before_nonce": 200300,
+        "after_nonce": 200301,
+        "target_start": 1796092704.389777,
+        "target_end": 1796092704.494962,
+        "end": 1796092704.525015
+      },
+      {
+        "start": 1796092704.5900319,
+        "before_nonce": 200302,
+        "after_nonce": 200303,
+        "target_start": 1796092704.6200829,
+        "target_end": 1796092704.725269,
+        "end": 1796092704.7553148
+      },
+      {
+        "start": 1796092704.820332,
+        "before_nonce": 200304,
+        "after_nonce": 200305,
+        "target_start": 1796092704.8503811,
+        "target_end": 1796092704.953574,
+        "end": 1796092704.981659
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 17,
+    "truth": "absent",
+    "client_port": 43226,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092705.216913,
+        "before_nonce": 200320,
+        "after_nonce": 200321,
+        "target_start": 1796092705.246969,
+        "target_end": 1796092705.349243,
+        "end": 1796092705.3792908
+      },
+      {
+        "start": 1796092705.4443069,
+        "before_nonce": 200322,
+        "after_nonce": 200323,
+        "target_start": 1796092705.4743612,
+        "target_end": 1796092705.57953,
+        "end": 1796092705.6095822
+      },
+      {
+        "start": 1796092705.674599,
+        "before_nonce": 200324,
+        "after_nonce": 200325,
+        "target_start": 1796092705.704654,
+        "target_end": 1796092705.8069062,
+        "end": 1796092705.836947
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 18,
+    "truth": "present",
+    "client_port": 43227,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092706.067148,
+        "before_nonce": 200340,
+        "after_nonce": 200341,
+        "target_start": 1796092706.097211,
+        "target_end": 1796092706.195005,
+        "end": 1796092706.2250519
+      },
+      {
+        "start": 1796092706.290066,
+        "before_nonce": 200342,
+        "after_nonce": 200343,
+        "target_start": 1796092706.3201122,
+        "target_end": 1796092706.4252758,
+        "end": 1796092706.4553149
+      },
+      {
+        "start": 1796092706.520333,
+        "before_nonce": 200344,
+        "after_nonce": 200345,
+        "target_start": 1796092706.5483,
+        "target_end": 1796092706.651359,
+        "end": 1796092706.678968
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 19,
+    "truth": "present",
+    "client_port": 43228,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092706.914442,
+        "before_nonce": 200360,
+        "after_nonce": 200361,
+        "target_start": 1796092706.9444978,
+        "target_end": 1796092707.0471191,
+        "end": 1796092707.077174
+      },
+      {
+        "start": 1796092707.1421921,
+        "before_nonce": 200362,
+        "after_nonce": 200363,
+        "target_start": 1796092707.172245,
+        "target_end": 1796092707.277441,
+        "end": 1796092707.307492
+      },
+      {
+        "start": 1796092707.372504,
+        "before_nonce": 200364,
+        "after_nonce": 200365,
+        "target_start": 1796092707.398314,
+        "target_end": 1796092707.5034869,
+        "end": 1796092707.531606
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 20,
+    "truth": "absent",
+    "client_port": 43229,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092707.764958,
+        "before_nonce": 200380,
+        "after_nonce": 200381,
+        "target_start": 1796092707.795018,
+        "target_end": 1796092707.8992152,
+        "end": 1796092707.92926
+      },
+      {
+        "start": 1796092707.9942741,
+        "before_nonce": 200382,
+        "after_nonce": 200383,
+        "target_start": 1796092708.0243258,
+        "target_end": 1796092708.128341,
+        "end": 1796092708.15839
+      },
+      {
+        "start": 1796092708.223404,
+        "before_nonce": 200384,
+        "after_nonce": 200385,
+        "target_start": 1796092708.2534568,
+        "target_end": 1796092708.358655,
+        "end": 1796092708.388701
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 21,
+    "truth": "absent",
+    "client_port": 43230,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092708.6239722,
+        "before_nonce": 200400,
+        "after_nonce": 200401,
+        "target_start": 1796092708.654025,
+        "target_end": 1796092708.756452,
+        "end": 1796092708.786504
+      },
+      {
+        "start": 1796092708.8482969,
+        "before_nonce": 200402,
+        "after_nonce": 200403,
+        "target_start": 1796092708.8783529,
+        "target_end": 1796092708.98041,
+        "end": 1796092709.010454
+      },
+      {
+        "start": 1796092709.075474,
+        "before_nonce": 200404,
+        "after_nonce": 200405,
+        "target_start": 1796092709.105535,
+        "target_end": 1796092709.210714,
+        "end": 1796092709.24076
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 22,
+    "truth": "present",
+    "client_port": 43231,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092709.476144,
+        "before_nonce": 200420,
+        "after_nonce": 200421,
+        "target_start": 1796092709.5062022,
+        "target_end": 1796092709.6113899,
+        "end": 1796092709.6414452
+      },
+      {
+        "start": 1796092709.7064588,
+        "before_nonce": 200422,
+        "after_nonce": 200423,
+        "target_start": 1796092709.7365131,
+        "target_end": 1796092709.841701,
+        "end": 1796092709.8717551
+      },
+      {
+        "start": 1796092709.936772,
+        "before_nonce": 200424,
+        "after_nonce": 200425,
+        "target_start": 1796092709.966819,
+        "target_end": 1796092710.071993,
+        "end": 1796092710.102039
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 23,
+    "truth": "absent",
+    "client_port": 43232,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092710.331094,
+        "before_nonce": 200440,
+        "after_nonce": 200441,
+        "target_start": 1796092710.358668,
+        "target_end": 1796092710.463787,
+        "end": 1796092710.493835
+      },
+      {
+        "start": 1796092710.5588522,
+        "before_nonce": 200442,
+        "after_nonce": 200443,
+        "target_start": 1796092710.588898,
+        "target_end": 1796092710.694088,
+        "end": 1796092710.724133
+      },
+      {
+        "start": 1796092710.789147,
+        "before_nonce": 200444,
+        "after_nonce": 200445,
+        "target_start": 1796092710.819197,
+        "target_end": 1796092710.924381,
+        "end": 1796092710.954432
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 24,
+    "truth": "present",
+    "client_port": 43233,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092711.181567,
+        "before_nonce": 200460,
+        "after_nonce": 200461,
+        "target_start": 1796092711.211631,
+        "target_end": 1796092711.3154109,
+        "end": 1796092711.3454878
+      },
+      {
+        "start": 1796092711.410527,
+        "before_nonce": 200462,
+        "after_nonce": 200463,
+        "target_start": 1796092711.440589,
+        "target_end": 1796092711.544915,
+        "end": 1796092711.5749729
+      },
+      {
+        "start": 1796092711.639986,
+        "before_nonce": 200464,
+        "after_nonce": 200465,
+        "target_start": 1796092711.670034,
+        "target_end": 1796092711.7752728,
+        "end": 1796092711.801908
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 25,
+    "truth": "absent",
+    "client_port": 43234,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092712.03331,
+        "before_nonce": 200480,
+        "after_nonce": 200481,
+        "target_start": 1796092712.0633721,
+        "target_end": 1796092712.163716,
+        "end": 1796092712.1937642
+      },
+      {
+        "start": 1796092712.2587788,
+        "before_nonce": 200482,
+        "after_nonce": 200483,
+        "target_start": 1796092712.2888398,
+        "target_end": 1796092712.394046,
+        "end": 1796092712.424088
+      },
+      {
+        "start": 1796092712.4891038,
+        "before_nonce": 200484,
+        "after_nonce": 200485,
+        "target_start": 1796092712.514911,
+        "target_end": 1796092712.614911,
+        "end": 1796092712.644963
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 26,
+    "truth": "absent",
+    "client_port": 43235,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092712.880138,
+        "before_nonce": 200500,
+        "after_nonce": 200501,
+        "target_start": 1796092712.910192,
+        "target_end": 1796092713.011575,
+        "end": 1796092713.041622
+      },
+      {
+        "start": 1796092713.1066399,
+        "before_nonce": 200502,
+        "after_nonce": 200503,
+        "target_start": 1796092713.136693,
+        "target_end": 1796092713.2418811,
+        "end": 1796092713.2719371
+      },
+      {
+        "start": 1796092713.3369548,
+        "before_nonce": 200504,
+        "after_nonce": 200505,
+        "target_start": 1796092713.367007,
+        "target_end": 1796092713.4721699,
+        "end": 1796092713.498252
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 27,
+    "truth": "absent",
+    "client_port": 43236,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092713.731591,
+        "before_nonce": 200520,
+        "after_nonce": 200521,
+        "target_start": 1796092713.7616498,
+        "target_end": 1796092713.863712,
+        "end": 1796092713.893761
+      },
+      {
+        "start": 1796092713.958782,
+        "before_nonce": 200522,
+        "after_nonce": 200523,
+        "target_start": 1796092713.988853,
+        "target_end": 1796092714.094047,
+        "end": 1796092714.124097
+      },
+      {
+        "start": 1796092714.189112,
+        "before_nonce": 200524,
+        "after_nonce": 200525,
+        "target_start": 1796092714.219172,
+        "target_end": 1796092714.3230588,
+        "end": 1796092714.353117
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 28,
+    "truth": "present",
+    "client_port": 43237,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092714.588508,
+        "before_nonce": 200540,
+        "after_nonce": 200541,
+        "target_start": 1796092714.61856,
+        "target_end": 1796092714.723016,
+        "end": 1796092714.748221
+      },
+      {
+        "start": 1796092714.81324,
+        "before_nonce": 200542,
+        "after_nonce": 200543,
+        "target_start": 1796092714.843294,
+        "target_end": 1796092714.9456158,
+        "end": 1796092714.975671
+      },
+      {
+        "start": 1796092715.040688,
+        "before_nonce": 200544,
+        "after_nonce": 200545,
+        "target_start": 1796092715.0707421,
+        "target_end": 1796092715.175967,
+        "end": 1796092715.206025
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 29,
+    "truth": "absent",
+    "client_port": 43238,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092715.4412942,
+        "before_nonce": 200560,
+        "after_nonce": 200561,
+        "target_start": 1796092715.4713569,
+        "target_end": 1796092715.5765948,
+        "end": 1796092715.606039
+      },
+      {
+        "start": 1796092715.671058,
+        "before_nonce": 200562,
+        "after_nonce": 200563,
+        "target_start": 1796092715.701117,
+        "target_end": 1796092715.806336,
+        "end": 1796092715.836388
+      },
+      {
+        "start": 1796092715.901407,
+        "before_nonce": 200564,
+        "after_nonce": 200565,
+        "target_start": 1796092715.931458,
+        "target_end": 1796092716.0366259,
+        "end": 1796092716.0648818
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 30,
+    "truth": "absent",
+    "client_port": 43239,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092716.298225,
+        "before_nonce": 200580,
+        "after_nonce": 200581,
+        "target_start": 1796092716.328279,
+        "target_end": 1796092716.428212,
+        "end": 1796092716.458262
+      },
+      {
+        "start": 1796092716.523277,
+        "before_nonce": 200582,
+        "after_nonce": 200583,
+        "target_start": 1796092716.553327,
+        "target_end": 1796092716.658506,
+        "end": 1796092716.688551
+      },
+      {
+        "start": 1796092716.753566,
+        "before_nonce": 200584,
+        "after_nonce": 200585,
+        "target_start": 1796092716.7815502,
+        "target_end": 1796092716.881553,
+        "end": 1796092716.9104562
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 31,
+    "truth": "absent",
+    "client_port": 43240,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092717.145608,
+        "before_nonce": 200600,
+        "after_nonce": 200601,
+        "target_start": 1796092717.175655,
+        "target_end": 1796092717.278217,
+        "end": 1796092717.308266
+      },
+      {
+        "start": 1796092717.373287,
+        "before_nonce": 200602,
+        "after_nonce": 200603,
+        "target_start": 1796092717.403349,
+        "target_end": 1796092717.508563,
+        "end": 1796092717.53862
+      },
+      {
+        "start": 1796092717.603633,
+        "before_nonce": 200604,
+        "after_nonce": 200605,
+        "target_start": 1796092717.631561,
+        "target_end": 1796092717.731543,
+        "end": 1796092717.761609
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 32,
+    "truth": "absent",
+    "client_port": 43241,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092717.99675,
+        "before_nonce": 200620,
+        "after_nonce": 200621,
+        "target_start": 1796092718.026806,
+        "target_end": 1796092718.128236,
+        "end": 1796092718.158282
+      },
+      {
+        "start": 1796092718.2233,
+        "before_nonce": 200622,
+        "after_nonce": 200623,
+        "target_start": 1796092718.2533581,
+        "target_end": 1796092718.35853,
+        "end": 1796092718.388576
+      },
+      {
+        "start": 1796092718.453592,
+        "before_nonce": 200624,
+        "after_nonce": 200625,
+        "target_start": 1796092718.483635,
+        "target_end": 1796092718.587389,
+        "end": 1796092718.617437
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 33,
+    "truth": "present",
+    "client_port": 43242,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092718.851862,
+        "before_nonce": 200640,
+        "after_nonce": 200641,
+        "target_start": 1796092718.881918,
+        "target_end": 1796092718.9871411,
+        "end": 1796092719.017195
+      },
+      {
+        "start": 1796092719.0822148,
+        "before_nonce": 200642,
+        "after_nonce": 200643,
+        "target_start": 1796092719.112273,
+        "target_end": 1796092719.211585,
+        "end": 1796092719.241632
+      },
+      {
+        "start": 1796092719.306649,
+        "before_nonce": 200644,
+        "after_nonce": 200645,
+        "target_start": 1796092719.336694,
+        "target_end": 1796092719.439924,
+        "end": 1796092719.46997
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 34,
+    "truth": "present",
+    "client_port": 43243,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092719.7053492,
+        "before_nonce": 200660,
+        "after_nonce": 200661,
+        "target_start": 1796092719.73154,
+        "target_end": 1796092719.828213,
+        "end": 1796092719.858261
+      },
+      {
+        "start": 1796092719.923284,
+        "before_nonce": 200662,
+        "after_nonce": 200663,
+        "target_start": 1796092719.953336,
+        "target_end": 1796092720.0584042,
+        "end": 1796092720.088459
+      },
+      {
+        "start": 1796092720.153476,
+        "before_nonce": 200664,
+        "after_nonce": 200665,
+        "target_start": 1796092720.1815329,
+        "target_end": 1796092720.2803469,
+        "end": 1796092720.310403
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 35,
+    "truth": "present",
+    "client_port": 43244,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092720.542176,
+        "before_nonce": 200680,
+        "after_nonce": 200681,
+        "target_start": 1796092720.572235,
+        "target_end": 1796092720.6774242,
+        "end": 1796092720.707475
+      },
+      {
+        "start": 1796092720.772495,
+        "before_nonce": 200682,
+        "after_nonce": 200683,
+        "target_start": 1796092720.802549,
+        "target_end": 1796092720.907732,
+        "end": 1796092720.937781
+      },
+      {
+        "start": 1796092720.998207,
+        "before_nonce": 200684,
+        "after_nonce": 200685,
+        "target_start": 1796092721.02826,
+        "target_end": 1796092721.128269,
+        "end": 1796092721.158319
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 36,
+    "truth": "present",
+    "client_port": 43245,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092721.393781,
+        "before_nonce": 200700,
+        "after_nonce": 200701,
+        "target_start": 1796092721.4238322,
+        "target_end": 1796092721.5269241,
+        "end": 1796092721.556968
+      },
+      {
+        "start": 1796092721.621983,
+        "before_nonce": 200702,
+        "after_nonce": 200703,
+        "target_start": 1796092721.648202,
+        "target_end": 1796092721.753376,
+        "end": 1796092721.783415
+      },
+      {
+        "start": 1796092721.8484328,
+        "before_nonce": 200704,
+        "after_nonce": 200705,
+        "target_start": 1796092721.878487,
+        "target_end": 1796092721.9815612,
+        "end": 1796092722.01161
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 37,
+    "truth": "present",
+    "client_port": 43246,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092722.246999,
+        "before_nonce": 200720,
+        "after_nonce": 200721,
+        "target_start": 1796092722.277055,
+        "target_end": 1796092722.3782442,
+        "end": 1796092722.408302
+      },
+      {
+        "start": 1796092722.473332,
+        "before_nonce": 200722,
+        "after_nonce": 200723,
+        "target_start": 1796092722.499207,
+        "target_end": 1796092722.59504,
+        "end": 1796092722.6202629
+      },
+      {
+        "start": 1796092722.685332,
+        "before_nonce": 200724,
+        "after_nonce": 200725,
+        "target_start": 1796092722.715421,
+        "target_end": 1796092722.814875,
+        "end": 1796092722.844966
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 38,
+    "truth": "absent",
+    "client_port": 43247,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092723.0802062,
+        "before_nonce": 200740,
+        "after_nonce": 200741,
+        "target_start": 1796092723.110261,
+        "target_end": 1796092723.209365,
+        "end": 1796092723.239423
+      },
+      {
+        "start": 1796092723.3007019,
+        "before_nonce": 200742,
+        "after_nonce": 200743,
+        "target_start": 1796092723.3307688,
+        "target_end": 1796092723.4315321,
+        "end": 1796092723.4615848
+      },
+      {
+        "start": 1796092723.526604,
+        "before_nonce": 200744,
+        "after_nonce": 200745,
+        "target_start": 1796092723.556651,
+        "target_end": 1796092723.661549,
+        "end": 1796092723.691606
+      }
+    ],
+    "status": "valid"
+  },
+  {
+    "trial": 39,
+    "truth": "present",
+    "client_port": 43248,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092723.926996,
+        "before_nonce": 200760,
+        "after_nonce": 200761,
+        "target_start": 1796092723.9570482,
+        "target_end": 1796092724.062239,
+        "end": 1796092724.092285
+      },
+      {
+        "start": 1796092724.1573,
+        "before_nonce": 200762,
+        "after_nonce": 200763,
+        "target_start": 1796092724.1873548,
+        "target_end": 1796092724.292555,
+        "end": 1796092724.322604
+      },
+      {
+        "start": 1796092724.3876202,
+        "before_nonce": 200764,
+        "after_nonce": 200765,
+        "target_start": 1796092724.417664,
+        "target_end": 1796092724.522877,
+        "end": 1796092724.548239
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  },
+  {
+    "trial": 40,
+    "truth": "present",
+    "client_port": 43249,
+    "server_port": 43200,
+    "observer_port": 43201,
+    "q": 4,
+    "rounds": [
+      {
+        "start": 1796092724.781562,
+        "before_nonce": 200780,
+        "after_nonce": 200781,
+        "target_start": 1796092724.811628,
+        "target_end": 1796092724.9125462,
+        "end": 1796092724.9426
+      },
+      {
+        "start": 1796092725.0076191,
+        "before_nonce": 200782,
+        "after_nonce": 200783,
+        "target_start": 1796092725.037664,
+        "target_end": 1796092725.142845,
+        "end": 1796092725.172897
+      },
+      {
+        "start": 1796092725.2379148,
+        "before_nonce": 200784,
+        "after_nonce": 200785,
+        "target_start": 1796092725.264864,
+        "target_end": 1796092725.3700612,
+        "end": 1796092725.40011
+      }
+    ],
+    "connection_survived": true,
+    "status": "valid"
+  }
+]

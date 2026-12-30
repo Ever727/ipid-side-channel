@@ -1,0 +1,116 @@
+run_id,condition,truth,prediction,elapsed_ms,probes_sent,status,notes
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,483.5,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,489.8,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,480.1,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,488.1,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,484.5,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,491.4,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,488.5,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,493.5,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,486.3,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,488.1,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,481.2,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,483.9,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,483.8,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,486.8,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,483.4,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,491.9,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,490.0,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,481.8,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,487.1,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,493.7,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,490.0,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,495.9,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,493.3,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,490.3,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,481.6,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,488.1,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,491.5,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,487.5,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,493.5,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,482.2,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,486.0,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,490.7,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,488.1,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,475.0,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,490.7,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,487.8,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,467.9,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,absent,undetermined,485.1,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,491.2,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_tcp_20261201,tcp_state_probe,present,undetermined,488.5,6,valid,observer_delta=0/0/0; rule=delta>0 means present
+macos15_crossflow_20261201,target_burst_16,independent,independent,43.5,2,valid,delta=60222; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.2,2,valid,delta=344; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.2,2,valid,delta=13575; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.2,2,valid,delta=32463; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_16,independent,independent,50.1,2,valid,delta=30033; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_16,independent,independent,43.9,2,valid,delta=7332; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_16,independent,independent,43.1,2,valid,delta=37524; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_16,independent,independent,43.0,2,valid,delta=25144; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.3,2,valid,delta=26119; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.3,2,valid,delta=58350; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_16,independent,independent,43.3,2,valid,delta=48876; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.2,2,valid,delta=54448; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.2,2,valid,delta=30018; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.6,2,valid,delta=19272; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.3,2,valid,delta=4598; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.3,2,valid,delta=62251; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.2,2,valid,delta=11582; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.2,2,valid,delta=46080; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.6,2,valid,delta=58708; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.1,2,valid,delta=47350; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.1,2,valid,delta=23814; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.3,2,valid,delta=34799; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.4,2,valid,delta=21855; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.2,2,valid,delta=18411; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.2,2,valid,delta=8183; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.3,2,valid,delta=45577; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.3,2,valid,delta=50539; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.4,2,valid,delta=48515; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.7,2,valid,delta=54421; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.2,2,valid,delta=34707; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_16,independent,independent,41.8,2,valid,delta=49362; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.1,2,valid,delta=48766; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.2,2,valid,delta=28850; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.2,2,valid,delta=54417; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.5,2,valid,delta=45959; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.1,2,valid,delta=48814; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_16,independent,independent,43.0,2,valid,delta=30883; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.4,2,valid,delta=63248; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.2,2,valid,delta=17257; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_16,independent,independent,41.9,2,valid,delta=8116; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.2,2,valid,delta=29240; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.5,2,valid,delta=2226; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.3,2,valid,delta=34132; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.4,2,valid,delta=20934; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.3,2,valid,delta=14482; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.2,2,valid,delta=58598; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.2,2,valid,delta=34305; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.4,2,valid,delta=2359; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.4,2,valid,delta=25455; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_16,independent,independent,40.9,2,valid,delta=33221; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.5,2,valid,delta=22748; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.3,2,valid,delta=6154; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.3,2,valid,delta=59630; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.5,2,valid,delta=30862; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.2,2,valid,delta=14188; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.3,2,valid,delta=23624; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.3,2,valid,delta=51380; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.2,2,valid,delta=46058; global_counter_prediction=1
+macos15_crossflow_20261201,target_burst_16,independent,independent,42.8,2,valid,delta=56690; global_counter_prediction=17
+macos15_crossflow_20261201,target_burst_0,independent,independent,0.2,2,valid,delta=14732; global_counter_prediction=1
+macos15_reassembly_20261201,in_order,reassemble,reassemble,50.4,2,valid,chosen_id=0xD102; received_bytes=2000
+macos15_reassembly_20261201,in_order,reassemble,reassemble,49.2,2,valid,chosen_id=0xD104; received_bytes=2000
+macos15_reassembly_20261201,in_order,reassemble,reassemble,44.5,2,valid,chosen_id=0xD106; received_bytes=2000
+macos15_reassembly_20261201,in_order,reassemble,reassemble,50.4,2,valid,chosen_id=0xD108; received_bytes=2000
+macos15_reassembly_20261201,in_order,reassemble,reassemble,48.5,2,valid,chosen_id=0xD10A; received_bytes=2000
+macos15_reassembly_20261201,reverse_order,reassemble,reassemble,50.3,2,valid,chosen_id=0xD10C; received_bytes=2000
+macos15_reassembly_20261201,reverse_order,reassemble,reassemble,47.8,2,valid,chosen_id=0xD10E; received_bytes=2000
+macos15_reassembly_20261201,reverse_order,reassemble,reassemble,43.9,2,valid,chosen_id=0xD110; received_bytes=2000
+macos15_reassembly_20261201,reverse_order,reassemble,reassemble,41.8,2,valid,chosen_id=0xD112; received_bytes=2000
+macos15_reassembly_20261201,reverse_order,reassemble,reassemble,49.8,2,valid,chosen_id=0xD114; received_bytes=2000
+macos15_reassembly_20261201,mismatched_id,drop,drop,346.7,2,valid,chosen_id=0xD116; received_bytes=0
+macos15_reassembly_20261201,mismatched_id,drop,drop,346.9,2,valid,chosen_id=0xD118; received_bytes=0
+macos15_reassembly_20261201,mismatched_id,drop,drop,347.8,2,valid,chosen_id=0xD11A; received_bytes=0
+macos15_reassembly_20261201,mismatched_id,drop,drop,350.9,2,valid,chosen_id=0xD11C; received_bytes=0
+macos15_reassembly_20261201,mismatched_id,drop,drop,348.7,2,valid,chosen_id=0xD11E; received_bytes=0

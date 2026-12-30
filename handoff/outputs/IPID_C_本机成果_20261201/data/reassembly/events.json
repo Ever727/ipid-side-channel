@@ -1,0 +1,152 @@
+[
+  {
+    "trial": 1,
+    "condition": "in_order",
+    "chosen_id": 53506,
+    "start": 1796093252.5137532,
+    "received": true,
+    "received_bytes": 2000,
+    "payload_matches": true,
+    "end": 1796093252.564127
+  },
+  {
+    "trial": 2,
+    "condition": "in_order",
+    "chosen_id": 53508,
+    "start": 1796093252.6173031,
+    "received": true,
+    "received_bytes": 2000,
+    "payload_matches": true,
+    "end": 1796093252.666475
+  },
+  {
+    "trial": 3,
+    "condition": "in_order",
+    "chosen_id": 53510,
+    "start": 1796093252.71774,
+    "received": true,
+    "received_bytes": 2000,
+    "payload_matches": true,
+    "end": 1796093252.762261
+  },
+  {
+    "trial": 4,
+    "condition": "in_order",
+    "chosen_id": 53512,
+    "start": 1796093252.817364,
+    "received": true,
+    "received_bytes": 2000,
+    "payload_matches": true,
+    "end": 1796093252.867733
+  },
+  {
+    "trial": 5,
+    "condition": "in_order",
+    "chosen_id": 53514,
+    "start": 1796093252.922791,
+    "received": true,
+    "received_bytes": 2000,
+    "payload_matches": true,
+    "end": 1796093252.971318
+  },
+  {
+    "trial": 6,
+    "condition": "reverse_order",
+    "chosen_id": 53516,
+    "start": 1796093253.022469,
+    "received": true,
+    "received_bytes": 2000,
+    "payload_matches": true,
+    "end": 1796093253.072721
+  },
+  {
+    "trial": 7,
+    "condition": "reverse_order",
+    "chosen_id": 53518,
+    "start": 1796093253.1277041,
+    "received": true,
+    "received_bytes": 2000,
+    "payload_matches": true,
+    "end": 1796093253.17555
+  },
+  {
+    "trial": 8,
+    "condition": "reverse_order",
+    "chosen_id": 53520,
+    "start": 1796093253.230193,
+    "received": true,
+    "received_bytes": 2000,
+    "payload_matches": true,
+    "end": 1796093253.274119
+  },
+  {
+    "trial": 9,
+    "condition": "reverse_order",
+    "chosen_id": 53522,
+    "start": 1796093253.329219,
+    "received": true,
+    "received_bytes": 2000,
+    "payload_matches": true,
+    "end": 1796093253.3710122
+  },
+  {
+    "trial": 10,
+    "condition": "reverse_order",
+    "chosen_id": 53524,
+    "start": 1796093253.423053,
+    "received": true,
+    "received_bytes": 2000,
+    "payload_matches": true,
+    "end": 1796093253.472834
+  },
+  {
+    "trial": 11,
+    "condition": "mismatched_id",
+    "chosen_id": 53526,
+    "start": 1796093253.5278971,
+    "received": false,
+    "received_bytes": 0,
+    "payload_matches": false,
+    "end": 1796093253.874628
+  },
+  {
+    "trial": 12,
+    "condition": "mismatched_id",
+    "chosen_id": 53528,
+    "start": 1796093253.92667,
+    "received": false,
+    "received_bytes": 0,
+    "payload_matches": false,
+    "end": 1796093254.273597
+  },
+  {
+    "trial": 13,
+    "condition": "mismatched_id",
+    "chosen_id": 53530,
+    "start": 1796093254.3286772,
+    "received": false,
+    "received_bytes": 0,
+    "payload_matches": false,
+    "end": 1796093254.676508
+  },
+  {
+    "trial": 14,
+    "condition": "mismatched_id",
+    "chosen_id": 53532,
+    "start": 1796093254.729238,
+    "received": false,
+    "received_bytes": 0,
+    "payload_matches": false,
+    "end": 1796093255.0801122
+  },
+  {
+    "trial": 15,
+    "condition": "mismatched_id",
+    "chosen_id": 53534,
+    "start": 1796093255.132053,
+    "received": false,
+    "received_bytes": 0,
+    "payload_matches": false,
+    "end": 1796093255.48077
+  }
+]

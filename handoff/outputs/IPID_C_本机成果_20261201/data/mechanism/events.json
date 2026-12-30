@@ -1,0 +1,113 @@
+[
+  {
+    "experiment": "udp_df0",
+    "count_requested": 4096,
+    "df_requested": 0,
+    "destination": "127.0.0.1",
+    "source_port": 43399,
+    "destination_port": 43300,
+    "payload_bytes": 64,
+    "start": 1796092356.6348329,
+    "sent": 4096,
+    "errors": [],
+    "end": 1796092367.223318,
+    "received": 4096,
+    "received_lengths": [
+      64
+    ]
+  },
+  {
+    "experiment": "udp_df1",
+    "count_requested": 1000,
+    "df_requested": 1,
+    "destination": "127.0.0.1",
+    "source_port": 43399,
+    "destination_port": 43301,
+    "payload_bytes": 64,
+    "start": 1796092367.224468,
+    "sent": 1000,
+    "errors": [],
+    "end": 1796092369.944492,
+    "received": 1000,
+    "received_lengths": [
+      64
+    ]
+  },
+  {
+    "experiment": "udp_other_destination",
+    "status": "unavailable",
+    "error": "[Errno 49] Can't assign requested address"
+  },
+  {
+    "experiment": "udp_large_df0",
+    "count_requested": 5,
+    "df_requested": 0,
+    "destination": "127.0.0.1",
+    "source_port": 43399,
+    "destination_port": 43303,
+    "payload_bytes": 32000,
+    "start": 1796092369.944984,
+    "sent": 0,
+    "errors": [
+      {
+        "errno": 40,
+        "message": "[Errno 40] Message too long"
+      },
+      {
+        "errno": 40,
+        "message": "[Errno 40] Message too long"
+      },
+      {
+        "errno": 40,
+        "message": "[Errno 40] Message too long"
+      },
+      {
+        "errno": 40,
+        "message": "[Errno 40] Message too long"
+      },
+      {
+        "errno": 40,
+        "message": "[Errno 40] Message too long"
+      }
+    ],
+    "end": 1796092370.6497521,
+    "received": 0,
+    "received_lengths": []
+  },
+  {
+    "experiment": "udp_large_df1",
+    "count_requested": 5,
+    "df_requested": 1,
+    "destination": "127.0.0.1",
+    "source_port": 43399,
+    "destination_port": 43304,
+    "payload_bytes": 32000,
+    "start": 1796092370.650311,
+    "sent": 0,
+    "errors": [
+      {
+        "errno": 40,
+        "message": "[Errno 40] Message too long"
+      },
+      {
+        "errno": 40,
+        "message": "[Errno 40] Message too long"
+      },
+      {
+        "errno": 40,
+        "message": "[Errno 40] Message too long"
+      },
+      {
+        "errno": 40,
+        "message": "[Errno 40] Message too long"
+      },
+      {
+        "errno": 40,
+        "message": "[Errno 40] Message too long"
+      }
+    ],
+    "end": 1796092371.356226,
+    "received": 0,
+    "received_lengths": []
+  }
+]

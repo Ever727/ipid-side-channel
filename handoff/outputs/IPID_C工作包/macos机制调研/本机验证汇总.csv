@@ -1,0 +1,5 @@
+test,protocol,df,n,zero_count,unique_count,collision_pairs,plus1_ratio,lag1_correlation,high_byte_chi_square,approx_p_value,conclusion
+udp_atomic,UDP,1,100,100,1,,0,,,,atomic packets use IPID 0
+udp_non_atomic_small,UDP,0,100,0,100,0,0,,,,nonzero nonsequential values
+udp_non_atomic_large,UDP,0,4096,0,3955,141,,0.019646,272.75,0.21245,pure random behavior and old 4096-entry queue excluded
+tcp_connection,TCP,1,8,8,1,,0,,,,SYN SYN-ACK ACK FIN packets all use IPID 0
